@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Softcare Company Uganda | Baby & Women Care</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#fdfaff;color:#2d2d2d}
+header{background:#0B2545;color:#fff;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:22px;font-weight:800} .logo span{color:#FF4D94}
+nav button{background:none;border:none;color:#fff;font-weight:700;font-size:15px;margin-left:14px;cursor:pointer}
+nav button.active{color:#FFC2D9;border-bottom:2px solid #FF4D94}
+.page{display:none;padding:0 0 40px} .page.active{display:block}
+.hero{background:linear-gradient(120deg,#0B2545 0%,#FF4D94 100%);color:#fff;padding:65px 20px;text-align:center}
+.hero small{background:#ffffff26;padding:7px 14px;border-radius:20px;font-weight:700}
+.hero h1{font-size:36px;margin:16px 0 10px;line-height:1.2}
+.hero p{max-width:650px;margin:0 auto 22px;line-height:1.6;opacity:.95}
+.btn{background:#fff;color:#0B2545;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block}
+.btn-pink{background:#FF4D94;color:#fff}
+.wrap{max-width:1000px;margin:auto;padding:40px 20px;text-align:center}
+.wrap h2{font-size:28px;color:#0B2545;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:25px}
+.card{background:#fff;border-radius:18px;padding:26px;box-shadow:0 8px 25px rgba(0,0,0,.07);text-align:left}
+.card b{color:#0B2545;font-size:18px}
+.card p{color:#666;line-height:1.6;margin-top:8px}
+.tag{display:inline-block;background:#FFE8F0;color:#FF4D94;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:800;margin-top:12px}
+.banner{background:#FFF0F6;padding:35px 20px;text-align:center}
+.banner h3{color:#0B2545}
+.loc{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:20px}
+.loc div{background:#fff;padding:20px;border-radius:16px;width:300px;text-align:left;box-shadow:0 5px 15px rgba(0,0,0,.05)}
+input,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:12px;margin-top:10px;font-size:15px}
+footer{background:#0B2545;color:#fff;text-align:center;padding:20px;font-size:14px;line-height:1.6}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Soft<span>care</span> <small style="font-size:11px;opacity:.8">UGANDA</small></div>
+<nav>
+<button class="active" onclick="show('home',this)">Home</button>
+<button onclick="show('products',this)">Products</button>
+<button onclick="show('contact',this)">Contact</button>
+</nav>
+</header>
+
+<!-- PAGE 1 : HOME -->
+<div id="home" class="page active">
+<div class="hero">
+<small>🇺🇬 PROUDLY MANUFACTURED IN UGANDA</small>
+<h1>Soft Care For<br>Every Family</h1>
+<p>Softcare Company Uganda manufactures premium baby diapers, baby wipes and women's sanitary pads — safe, soft, affordable and made with love in Uganda.</p>
+<button class="btn" onclick="show('products',document.querySelectorAll('nav button')[1])">Explore Products →</button>
+</div>
+<div class="wrap"><h2>Why Families Trust Softcare</h2><p>We don't just import. We manufacture our own products in Lugazi, with strict quality control for Ugandan mothers and babies.</p>
+<div class="grid">
+<div class="card"><div style="font-size:38px">🛡️</div><b>Safe & Gentle</b><p>Dermatologically tested for delicate baby skin and sensitive skin.</p><span class="tag">TRUSTED QUALITY</span></div>
+<div class="card"><div style="font-size:38px">🏭</div><b>Made In Uganda</b><p>Manufactured in our Lugazi factory, creating jobs for Ugandans.</p><span class="tag">100% UGANDAN</span></div>
+<div class="card"><div style="font-size:38px">💰</div><b>Affordable For All</b><p>Premium quality at a price every family can afford.</p><span class="tag">BEST VALUE</span></div>
+</div></div>
+<div class="banner"><h3>Hosted By Softcare Company Uganda</h3><p style="margin-top:8px">Official Company Website • Presented by <b>Buyela Pricissilla</b></p></div>
+</div>
+
+<!-- PAGE 2 : PRODUCTS -->
+<div id="products" class="page">
+<div class="wrap"><h2>Our Products</h2><p>All products are manufactured by Softcare in Lugazi, Uganda.</p>
+<div class="grid">
+<div class="card"><div style="font-size:40px">👶</div><b>Softcare Baby Diapers / Pampers</b><p>Super absorbent, soft, leak-proof. Day & night protection. Sizes: Newborn, S, M, L, XL.</p><span class="tag">BEST SELLER</span></div>
+<div class="card"><div style="font-size:40px">🧻</div><b>Softcare Baby Wipes</b><p>Alcohol-free, gentle & fresh. Perfect for nappy change, hands & face. Pack of 80 wipes.</p><span class="tag">GENTLE CARE</span></div>
+<div class="card"><div style="font-size:40px">🌸</div><b>Softcare Sanitary Pads</b><p>Ultra-absorbent, comfortable & leak-proof. For confident days. Normal & Night.</p><span class="tag">FOR WOMEN</span></div>
+<div class="card"><div style="font-size:40px">🧴</div><b>Softcare Baby Care Range</b><p>Soft, safe essentials made for delicate baby skin.</p><span class="tag">NEW</span></div>
+</div>
+<br><button class="btn btn-pink" onclick="show('contact',document.querySelectorAll('nav button')[2])">Order Now →</button>
+</div></div>
+
+<!-- PAGE 3 : CONTACT -->
+<div id="contact" class="page">
+<div class="wrap"><h2>Contact & Visit Us</h2><p>For wholesale, retail, shops and distributors across Uganda.</p>
+<div class="loc">
+<div><b>🏭 Main Factory - Lugazi</b><p>Lugazi, Buikwe District, Uganda<br>Where all Softcare products are manufactured.</p></div>
+<div><b>🏢 Branch - Kampala</b><p>Kampala, Uganda<br>Sales, Distribution & Customer Care.</p></div>
+</div>
+<div style="max-width:550px;margin:25px auto;text-align:left;background:#fff;padding:22px;border-radius:16px;box-shadow:0 5px 15px rgba(0,0,0,.06)">
+<b>Send Us A Message</b>
+<input placeholder="Your Name">
+<input placeholder="Your Phone / WhatsApp">
+<textarea rows="3" placeholder="What do you want to order? e.g. 50 packs Diapers"></textarea>
+<a href="https://wa.me/256700000000" style="display:block;text-align:center;background:#25D366;color:#fff;padding:14px;border-radius:12px;text-decoration:none;font-weight:800;margin-top:12px">Send on WhatsApp</a>
+<p style="text-align:center;margin-top:12px;font-size:14px">📞 +256 700 000 000 • 📧 info@softcareuganda.com</p>
+</div></div></div>
+
+<footer>© 2026 Softcare Company Uganda • Lugazi - Kampala<br>Hosted by Softcare Company Uganda • Presented by Buyela Pricissilla<br>100% Made in Uganda</footer>
+
+<script>
+function show(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo(0,0)}
+</script>
+</body>
+</html>

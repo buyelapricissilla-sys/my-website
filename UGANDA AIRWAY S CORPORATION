@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uganda Airlines Corporation (UAC)</title>
+<style>
+body{margin:0;font-family:Arial;background:#fff6e6;color:#333;line-height:1.6}
+header{background:#d90000;color:#fff;padding:25px;text-align:center;border-bottom:7px solid #000}
+header h1{margin:0;font-size:30px}
+header p{font-style:italic;font-size:18px;margin:5px 0 0}
+nav{background:#000;padding:13px;text-align:center}
+nav a{color:#fff;text-decoration:none;font-weight:bold;margin:0 15px;font-size:17px}
+main{padding:10px 20px 40px 20px}
+.card{background:#fff;border:1px solid #ddd;border-left:7px solid #d90000;padding:15px;margin:15px 0;border-radius:10px}
+h2{color:#d90000}
+label{font-weight:bold;display:block;margin-top:12px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:6px;margin-top:5px;box-sizing:border-box}
+.btn-send{background:#d90000;color:#fff;border:none;padding:13px 28px;border-radius:6px;font-weight:bold;margin-top:15px}
+.btn-cancel{background:#333;color:#fff;border:none;padding:13px 28px;border-radius:6px;font-weight:bold;margin-top:15px}
+footer{background:#000;color:#fff;text-align:center;padding:20px;margin:40px 0 0}
+</style>
+</head>
+<body>
+
+<header>
+<h1>UGANDA AIRLINES CORPORATION <span>(UAC)</span></h1>
+<p>Let's fly you to and fro Pearl of Africa</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#booking">Booking</a>
+<a href="#contacts">Contacts</a>
+</nav>
+
+<main>
+<h2 id="home">Home Page</h2>
+<p>Uganda Airlines Corporation (UAC) handles booking of flights to various destinations across the world, it also works in partnership with the Uganda Tourism Board to promote all the tourist activities in Uganda such as game parks, geographical features, and culture.</p>
+<p><b>Our Vision Statement:</b> To be the best airline across the East African region.</p>
+<p><b>Our Mission Statement:</b> Providing Ugandans with quality services.</p>
+
+<h2 id="services"><b>(b) Services Page</b></h2>
+<p>The services UAC offers to its clients:</p>
+<div class="card"><h3>1. Booking of Flights Worldwide</h3><p>We handle booking of flights to various destinations across the world.</p></div>
+<div class="card"><h3>2. Short Distance Flights</h3><p>Short distance flights tailored for businesses and organizations.</p></div>
+<div class="card"><h3>3. Tourism Promotion</h3><p>We promote parks, geographical features, and culture.</p></div>
+<div class="card"><h3>4. Promotion of Luxurious Hotels</h3><p>We promote luxurious Hotels in Uganda and abroad.</p></div>
+
+<h2 id="booking"><b>(c) Booking Page</b></h2>
+<form>
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" required>
+<label>Email / Phone</label>
+<input type="text" placeholder="Enter your email" required>
+<label>From</label>
+<select required>
+<option value="">Select From</option>
+<option>Entebbe (EBB)</option>
+<option>Nairobi (NBO)</option>
+<option>Dar es Salaam (DAR)</option>
+<option>Kigali (KGL)</option>
+<option>Dubai (DXB)</option>
+<option>London (LHR)</option>
+</select>
+<label>To</label>
+<select required>
+<option value="">Select To</option>
+<option>Entebbe (EBB)</option>
+<option>Nairobi (NBO)</option>
+<option>Dar es Salaam (DAR)</option>
+<option>Kigali (KGL)</option>
+<option>Dubai (DXB)</option>
+<option>London (LHR)</option>
+</select>
+<label>Travel Date</label>
+<input type="date" required>
+<button type="submit" class="btn-send">Book Flight</button>
+<button type="reset" class="btn-cancel">Cancel</button>
+</form>
+
+<hr>
+
+<h2 id="contacts"><b>(d) Contacts Page</b></h2>
+<p><b>Address:</b> Entebbe International Airport, Entebbe, Uganda<br>
+<b>Email:</b> info@uac.ug<br>
+<b>Phone:</b> +256 700 000 000</p>
+
+<h3>Client Contact Form</h3>
+<form>
+<label>Name of the Client</label>
+<input type="text" placeholder="Enter your full name" required>
+<label>Client Email</label>
+<input type="email" placeholder="Enter your email" required>
+<label>Phone</label>
+<input type="text" placeholder="Enter your phone" required>
+<label>Select Subject</label>
+<select required>
+<option value="">-- Select Subject --</option>
+<option>Appreciation</option>
+<option>Complaint</option>
+<option>Inquiry</option>
+</select>
+<label>Message</label>
+<textarea rows="5" placeholder="Give details of your message here"></textarea>
+<button type="submit" class="btn-send">Send Message</button>
+<button type="reset" class="btn-cancel">Cancel Message</button>
+</form>
+</main>
+
+<footer>
+<p><b>By: BUYELA PRICISSILLA / 25/U/BAIT/2D/U/A1115</b></p>
+<p>© 2026 Uganda Airlines Corporation (UAC)<br>Let's fly you to and fro the Pearl of Africa<br>Entebbe, Uganda | Email: info@uac.ug | Tel: +256 700 000 000<br>2026 UAC. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
